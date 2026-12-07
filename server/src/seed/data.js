@@ -1,0 +1,46 @@
+export const profiles = [
+  ['maya', 'Maya Thompson', 'Designer, weekend walker, and collector of little ideas.'],
+  ['alex', 'Alex Kim', 'Good coffee, quiet trails, and cameras that are older than me.'],
+  ['priya', 'Priya Shah', 'Product designer exploring systems, accessibility, and everyday stories.'],
+  ['leo', 'Leo Miller', 'Photographer and enthusiastic neighborhood explorer.'],
+  ['sofia', 'Sofia Reyes', 'Sketchbooks, small studios, and excellent pastries.'],
+  ['jordan', 'Jordan Brooks', 'Building things for the web. Usually listening to jazz.'],
+  ['nhi', 'Nhi Tran', 'Interested in ceramics, typography, and slow mornings.'],
+  ['emma', 'Emma Wells', 'Curious about art, urban places, and what we make together.'],
+]
+
+export const posts = [
+  [1, 'Took the long way home this weekend. A quiet lake, a little rain, and nowhere else to be. Already thinking about the next trail.', 'lake'],
+  [4, 'A slow morning with a good espresso and a fresh page. Anyone else get their best ideas away from their desk?', 'coffee'],
+  [0, 'Started a small weekly ritual: write down one thing I learned, one thing I made, and one person who helped. It makes the week feel a little more tangible.'],
+  [2, 'What is one tiny detail in an app that makes your day easier? I’m collecting examples of thoughtful design.'],
+  [3, 'Some rooms are worth visiting for the light alone.', 'museum'],
+  [5, 'Finally finished a little website that has been sitting in my drafts for months. Shipping something small feels very good.'],
+  [6, 'Two hours at an open ceramics studio and a remarkably crooked mug. Definitely going back.'],
+  [7, 'I’ve been making maps of my favorite walks. Turns out friendly bookstores are my most reliable landmarks.'],
+  [0, 'Exploring a muted palette for a little print project. The dusty sage is staying.', 'studio'],
+  [1, 'The best part of getting an old film camera working is getting back a photograph you forgot you took.'],
+  [4, 'If you had an entire evening to make something just for yourself, what would you make?'],
+  [2, 'Spent the afternoon writing better empty-state copy. Clear language does so much of the work.'],
+  [3, 'A friend lent me a tiny point-and-shoot. A fixed lens somehow makes walking with a camera feel easier.'],
+  [5, 'Tried keeping a scratchpad next to my keyboard for the week. A surprising number of problems get simpler on paper.'],
+  [6, 'Today’s lesson from the studio: letting the clay rest is part of the work.'],
+  [7, 'Took myself to a gallery on a weekday afternoon. Having a room to yourself changes how you look at things.', 'museum'],
+  [0, 'I finally reorganized my references by the feeling I want to create instead of the type of project. Already finding things again.'],
+  [1, 'Weekend field notes: bring the heavier jacket, leave earlier, and stop for the pie.'],
+  [4, 'Started a sketchbook swap with a friend. We each add one drawing and pass it back on Fridays.'],
+  [2, 'I like the idea of design reviews ending with one very specific question somebody is excited to answer.'],
+  [3, 'My favorite portraits from this week were the ones taken between poses.'],
+  [5, 'Built a tiny reading tracker with three buttons and no dashboard. Turns out I use it more that way.'],
+  [6, 'A few new glaze samples from the studio. The blue looked completely different after firing.'],
+  [7, 'Found a neighborhood café that keeps a community noticeboard. More good ideas on it than in my bookmarks.', 'coffee'],
+]
+
+export const commentText = [
+  'Thanks for sharing this. It makes me want to try it too.',
+  'I love this perspective. The little details really matter.',
+  'This is such a good reminder for the week.',
+  'Saving this for a little inspiration later.',
+  'I’m glad you posted this. Let’s compare notes sometime.',
+  'This sounds like a lovely way to spend an afternoon.',
+]
